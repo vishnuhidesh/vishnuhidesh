@@ -144,7 +144,6 @@ My work and interests span offensive security, network security, SIEM, threat hu
 ### Additional Credentials
 
 - NASSCOM NCVET Security Analyst V3
-- Offenso Certified Security Professional
 
 ---
 
